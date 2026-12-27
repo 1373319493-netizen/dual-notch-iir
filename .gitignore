@@ -1,0 +1,6 @@
+*.wav
+*.vcd
+*.asv
+/sim
+/input_samples.txt
+/output_samples.txt
